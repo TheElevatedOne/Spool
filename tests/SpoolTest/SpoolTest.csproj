@@ -1,0 +1,65 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>SpoolTest</AssemblyName>
+    <RootNamespace>SpoolTest</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <DebugType>portable</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NeutralLanguage>EN</NeutralLanguage>
+    <Version>1.0.0</Version>
+    <!-- Processor architecture mismatch with PlayMaker's ConditionalExpression. -->
+    <NoWarn>$(NoWarn);MSB3270</NoWarn>
+  </PropertyGroup>
+
+  <!--
+    Reference paths. Override on the command line / via the Makefile, e.g.
+      dotnet build -p:SilksongDir="/path/to/Hollow Knight Silksong" -p:ProfileDir="/path/to/r2modman/profile"
+    The profile needs BepInEx (BepInExPack_Silksong) and silksong_modding-ModMenu installed.
+  -->
+  <PropertyGroup>
+    <SilksongDir Condition="'$(SilksongDir)' == ''">$(HOME)/.local/share/Steam/steamapps/common/Hollow Knight Silksong</SilksongDir>
+    <ProfileDir Condition="'$(ProfileDir)' == ''">$(HOME)/.config/r2modmanPlus-local/HollowKnightSilksong/profiles/test</ProfileDir>
+    <ManagedDir>$(SilksongDir)/Hollow Knight Silksong_Data/Managed</ManagedDir>
+    <BepInExCoreDir>$(ProfileDir)/BepInEx/core</BepInExCoreDir>
+    <ModMenuDll>$(ProfileDir)/BepInEx/plugins/silksong_modding-ModMenu/Silksong.ModMenu.dll</ModMenuDll>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="tools/**;tests/**;bin/**;obj/**;dist/**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="UnityEngine.ScreenCaptureModule" HintPath="$(ManagedDir)/UnityEngine.ScreenCaptureModule.dll" Private="false" />
+    <Reference Include="BepInEx" HintPath="$(BepInExCoreDir)/BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(BepInExCoreDir)/0Harmony.dll" Private="false" />
+    <Reference Include="Silksong.ModMenu" HintPath="$(ModMenuDll)" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(ManagedDir)/Assembly-CSharp.dll" Private="false" Publicize="true" />
+    <Reference Include="PlayMaker" HintPath="$(ManagedDir)/PlayMaker.dll" Private="false" />
+    <Reference Include="TeamCherry.Localization" HintPath="$(ManagedDir)/TeamCherry.Localization.dll" Private="false" />
+    <Reference Include="TeamCherry.SharedUtils" HintPath="$(ManagedDir)/TeamCherry.SharedUtils.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(ManagedDir)/UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(ManagedDir)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.Physics2DModule" HintPath="$(ManagedDir)/UnityEngine.Physics2DModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AnimationModule" HintPath="$(ManagedDir)/UnityEngine.AnimationModule.dll" Private="false" />
+    <Reference Include="Assembly-CSharp-firstpass" HintPath="$(ManagedDir)/Assembly-CSharp-firstpass.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(ManagedDir)/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="UnityEngine.AudioModule" HintPath="$(ManagedDir)/UnityEngine.AudioModule.dll" Private="false" />
+    <Reference Include="UnityEngine.ParticleSystemModule" HintPath="$(ManagedDir)/UnityEngine.ParticleSystemModule.dll" Private="false" />
+    <Reference Include="UnityEngine.InputLegacyModule" HintPath="$(ManagedDir)/UnityEngine.InputLegacyModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UIModule" HintPath="$(ManagedDir)/UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(ManagedDir)/UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="TeamCherry.TK2D" HintPath="$(ManagedDir)/TeamCherry.TK2D.dll" Private="false" />
+    <Reference Include="UnityEngine.ImageConversionModule" HintPath="$(ManagedDir)/UnityEngine.ImageConversionModule.dll" Private="false" />
+    <Reference Include="Unity.TextMeshPro" HintPath="$(ManagedDir)/Unity.TextMeshPro.dll" Private="false" />
+  </ItemGroup>
+
+</Project>

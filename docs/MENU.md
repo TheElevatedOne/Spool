@@ -1,0 +1,154 @@
+# Spool menu
+
+Every option as it appears in Options → Mods → Spool, in the same order. Each line: name `identifier` — type (default). Option identifiers are the config section and key in `BepInEx/config/com.elevated.Spool.cfg`; screen identifiers (`SCREEN_…`) are the keys in `languages/en.json`. Both stay the same when a name or category is renamed. Descriptions show on one line: keep them under about 88 characters or they run off the menu.
+
+- **Spool** `SCREEN_MAIN`
+  - **Active Features** `SCREEN_ACTIVE` — read-only list of every setting that is not at its default
+  - **Tools** `SCREEN_TOOLS`
+    - **Compass** `SCREEN_COMPASS`
+      - Free to Buy `Tools.Compass.FreeToBuy` — on/off (default off)
+      - Auto Equip `Tools.Compass.AutoEquip` — on/off (default off)
+      - Equip Without Owning `Tools.Compass.WithoutOwning` — on/off (default off)
+    - **Magnetite Brooch** `SCREEN_BROOCH`
+      - Free to Buy `Tools.MagnetiteBrooch.FreeToBuy` — on/off (default off)
+      - Auto Equip `Tools.MagnetiteBrooch.AutoEquip` — on/off (default off)
+      - Equip Without Owning `Tools.MagnetiteBrooch.WithoutOwning` — on/off (default off)
+      - Shell Shard Magnet `Tools.MagnetiteBrooch.AttractShellShards` — on/off (default off)
+      - Auto Pickup `Tools.MagnetiteBrooch.AutoPickup` — on/off (default off)
+    - **Longclaw** `SCREEN_LONGCLAW`
+      - Auto Equip `Tools.Longclaw.AutoEquip` — on/off (default off)
+      - Equip Without Owning `Tools.Longclaw.WithoutOwning` — on/off (default off)
+      - Longclaw Range `Tools.Longclaw.Range` — slider 1–2.5 (default 1.25)
+    - **Silkspeed Anklets** `SCREEN_ANKLETS`
+      - Auto Equip `Tools.SilkspeedAnklets.AutoEquip` — on/off (default off)
+      - Equip Without Owning `Tools.SilkspeedAnklets.WithoutOwning` — on/off (default off)
+      - No Silk Cost `Tools.SilkspeedAnklets.NoSilkCost` — on/off (default off)
+    - **Scuttlebrace** `SCREEN_SCUTTLEBRACE`
+      - Free to Buy `Tools.Scuttlebrace.FreeToBuy` — on/off (default off)
+      - Auto Equip `Tools.Scuttlebrace.AutoEquip` — on/off (default off)
+      - Equip Without Owning `Tools.Scuttlebrace.WithoutOwning` — on/off (default off)
+    - **Injector Band** `SCREEN_INJECTOR_BAND`
+      - Auto Equip `Tools.InjectorBand.AutoEquip` — on/off (default off)
+      - Equip Without Owning `Tools.InjectorBand.WithoutOwning` — on/off (default off)
+    - **Wreath of Purity** `SCREEN_WREATH`
+      - Auto Equip `Tools.WreathOfPurity.AutoEquip` — on/off (default off)
+      - Equip Without Owning `Tools.WreathOfPurity.WithoutOwning` — on/off (default off)
+      - No Decay `Tools.WreathOfPurity.NoDecay` — on/off (default off)
+    - **Flea Brew** `SCREEN_FLEA_BREW`
+      - Longer Flea Brew `Tools.FleaBrew.LongerDuration` — on/off (default off)
+        - Flea Brew Duration `Tools.FleaBrew.DurationSeconds` — slider 5–300 (default 60)
+      - No Flea Brew Flashing `Tools.FleaBrew.NoFlashing` — on/off (default off)
+    - **Flintslate** `SCREEN_FLINTSLATE`
+      - Longer Needle Coating `Tools.Flintslate.LongerDuration` — on/off (default off)
+        - Coating Duration `Tools.Flintslate.DurationSeconds` — slider 5–300 (default 60)
+      - No Coating Flashing `Tools.Flintslate.NoFlashing` — on/off (default off)
+    - Throw Tools While Sprinting `Tools.Throwing.WhileSprinting` — on/off (default off)
+    - **Tool Refund & Replenish** `SCREEN_REFUND`
+      - Refund on Death `Tools.RefundAndReplenish.RefundOnDeath` — on/off (default off)
+      - Refill When Not Using Tools `Tools.RefundAndReplenish.ReplenishWhenIdle` — on/off (default off)
+        - Refill After Idle `Tools.RefundAndReplenish.IdleSeconds` — slider 5–120 (default 30)
+        - Replenish Cost `Tools.RefundAndReplenish.Cost` — choice: Free / Shell Shards (default Shell Shards)
+        - Replenish Amount `Tools.RefundAndReplenish.Amount` — choice: Percentage / All at Once (default Percentage)
+        - Percent per Refill `Tools.RefundAndReplenish.Percent` — slider 5–100 (default 25)
+        - Refill Interval `Tools.RefundAndReplenish.IntervalSeconds` — slider 1–30 (default 5)
+    - **All Tools Unlockable** `SCREEN_UNLOCKABLE`
+      - Silkshots `Tools.AllToolsUnlockable.Silkshots` — on/off (default off)
+      - Purse or Satchel `Tools.AllToolsUnlockable.PurseOrSatchel` — on/off (default off)
+      - Curveclaw `Tools.AllToolsUnlockable.Curveclaw` — on/off (default off)
+      - Druid's Eye `Tools.AllToolsUnlockable.DruidsEye` — on/off (default off)
+      - Claw Mirror `Tools.AllToolsUnlockable.ClawMirror` — on/off (default off)
+      - Snare Setter `Tools.AllToolsUnlockable.SnareSetter` — on/off (default off)
+      - Needle Phial `Tools.AllToolsUnlockable.NeedlePhial` — on/off (default off)
+  - **Crests** `SCREEN_CRESTS`
+    - Witch Bind Size `Crests.WitchCrest.BindSize` — slider 1–3 (default 1)
+    - Longclaw Bind Size `Crests.WitchCrest.BindSizeWithLongclaw` — slider 1–3 (default 1)
+    - Any-Colour Slots `Crests.Slots.AnyColour` — on/off (default off)
+    - Critical Hits with Every Crest `Crests.AllCrests.CriticalHits` — on/off (default off)
+      - Crit Chance Bonus `Crests.AllCrests.CritChanceBonus` — slider 0–1 (default 0.25)
+    - Pogo Angle `Crests.AllCrests.PogoAngle` — slider 0%–100% = 45°–90° (default 33% = 60°, vanilla)
+    - Shaman Crest Dive Bind `Crests.ShamanCrest.DiveBind` — on/off (default off)
+  - **Healing** `SCREEN_HEALING`
+    - *Bind* (group title)
+    - Bind Heals to Full `Bind.FullHeal` — on/off (default off)
+      - Extra Masks per Bind `Bind.ExtraMasks` — slider 0–10 (default 0)
+    - Bind Silk Cost `Bind.SilkCost` — slider 1–9 (default 9)
+    - Silk Suture `Bind.SilkSuture.Enabled` — on/off (default off)
+      - Multibinder Split `Bind.SilkSuture.MultibinderSplit` — choice: 1 + 1 + 2 / 1 + 2 + 1 (default 1 + 1 + 2)
+      - Witch Crest Suture `Bind.SilkSuture.WitchCrest` — on/off (default off)
+      - Beast Crest Suture `Bind.SilkSuture.BeastCrest` — on/off (default off)
+      - Shaman Crest Suture `Bind.SilkSuture.ShamanCrest` — on/off (default off)
+      - Suture While Maggoted `Bind.SilkSuture.Maggoted` — on/off (default off)
+      - Suture with Lifeblood `Bind.SilkSuture.Lifeblood` — on/off (default off)
+    - *Silk* (group title)
+    - Silk per Hit `Silk.Regen.SilkPerHit` — slider 1–5 (default 1)
+    - Extra Silk Hearts `Silk.Regen.ExtraSilkHearts` — slider 0–10 (default 0)
+    - Silk on Needle Parry `Silk.Parry.NeedleParrySilk` — slider 0–9 (default 0)
+    - Cross Stitch Refund `Silk.Parry.CrossStitchRefund` — choice: Off / Successful Parry / Missed Parry (default Off)
+      - Cross Stitch Silk `Silk.Parry.CrossStitchSilk` — slider 1–9 (default 4)
+    - Free Clawline `Silk.Clawline.NoSilkCost` — on/off (default off)
+    - *Masks* (group title)
+    - Mask Regen `Masks.Regen.Enabled` — on/off (default off)
+      - Mask Regen Delay `Masks.Regen.DelaySeconds` — slider 5–120 (default 20)
+      - Mask Regen Interval `Masks.Regen.IntervalSeconds` — slider 1–60 (default 15)
+    - No Double Damage `Masks.Damage.NoDoubleDamage` — on/off (default off)
+  - **Collectibles** `SCREEN_COLLECTIBLES`
+    - *Rosaries* (group title)
+    - Rosary Multiplier `Collectibles.Rosaries.Multiplier` — slider 1–10 (default 1)
+    - Rosaries Never Lost `Collectibles.Rosaries.NeverPermanentlyLost` — on/off (default off)
+      - Rosaries Kept `Collectibles.Rosaries.KeepPercent` — slider 1–100 (default 100)
+      - Cocoon Location `Collectibles.Rosaries.CocoonLocation` — choice: Previous Death / Last Death / Near Respawn (default Previous Death)
+    - All Enemies Drop Rosaries `Collectibles.Rosaries.EnemyDrops` — on/off (default off)
+      - Enemy HP per Rosary `Collectibles.Rosaries.HealthPerRosary` — slider 1–50 (default 5)
+    - *Shell Shards* (group title)
+    - Shard Multiplier `Collectibles.ShellShards.Multiplier` — slider 1–10 (default 1)
+    - Uncapped Shards `Collectibles.ShellShards.Uncapped` — on/off (default off)
+    - All Enemies Drop Shards `Collectibles.ShellShards.EnemyDrops` — on/off (default off)
+      - Enemy HP per Shard `Collectibles.ShellShards.HealthPerShard` — slider 1–50 (default 5)
+  - **Wishes** `SCREEN_WISHES`
+    - Unbreakable Deliveries `Wishes.Deliveries.NoDamage` — on/off (default off)
+    - No Delivery Timer `Wishes.Deliveries.NoTimer` — on/off (default off)
+    - Gather and Hunt Wishes `Wishes.Quests.GatherAndHunt` — choice: Off / Auto-Complete / One Pickup / Multiplier (default Off)
+      - Wish Item Multiplier `Wishes.Quests.Multiplier` — slider 2–10 (default 2)
+    - *Journal* (group title)
+    - One Kill per Journal Entry `Journal.HuntersJournal.OneKill` — on/off (default off)
+    - Always Own the Farsight `Journal.Farsight.AlwaysOwned` — on/off (default off)
+    - **Flea Festival** `SCREEN_FLEA_FESTIVAL`
+      - Juggling Scores `FleaFestival.JuggleScore` — slider 0.1–3 (default 1)
+      - Bouncing Scores `FleaFestival.BounceScore` — slider 0.1–3 (default 1)
+      - Dodging Scores `FleaFestival.DodgeScore` — slider 0.1–3 (default 1)
+      - Juggling Speed `FleaFestival.JuggleSpeed` — slider 0.25–3 (default 1)
+      - Bouncing Speed `FleaFestival.BounceSpeed` — slider 0.25–3 (default 1)
+      - Dodging Speed `FleaFestival.DodgeSpeed` — slider 0.25–3 (default 1)
+  - **Map** `SCREEN_MAP`
+    - Auto Map Rooms `Map.AutoMapScene` — on/off (default off)
+      - Map Without Region Map `Map.WithoutRegionMap` — on/off (default off)
+    - Reveal Region Outline `Map.RevealRoughRegion` — on/off (default off)
+      - Map Without Quill `Map.WithoutQuill` — on/off (default off)
+    - Shakra Stays Onsite `Map.Shakra.AlwaysOnsite` — on/off (default off)
+  - **HUD** `SCREEN_HUD`
+    - **Auto-Hide HUD** `SCREEN_AUTO_HIDE`
+      - Auto-Hide HUD `HUD.AutoHide.Enabled` — on/off (default off)
+        - Hidden HUD Opacity `HUD.AutoHide.HiddenOpacity` — slider 0–1 (default 0)
+        - Fade-Out Time `HUD.AutoHide.FadeSeconds` — slider 0.1–3 (default 0.5)
+        - Linger Time `HUD.AutoHide.LingerSeconds` — slider 0–30 (default 5)
+        - Enemy Show Distance `HUD.AutoHide.EnemyDistance` — slider 5–100 (default 25)
+        - Show at Low Health `HUD.AutoHide.ShowBelowHealthPercent` — slider 0–100 (default 50)
+        - Show at Low Silk `HUD.AutoHide.ShowBelowSilkPercent` — slider 0–100 (default 0)
+    - Recent Items `HUD.RecentItems.Enabled` — on/off (default off)
+      - Recent Items Shown `HUD.RecentItems.Count` — slider 1–15 (default 5)
+  - **Menus and Saves** `SCREEN_MENUS`
+    - Return to Bench `Menus.ReturnToBench` — on/off (default off)
+    - No Right-Stick Slider Snap `Menus.NoSliderStickSnap` — on/off (default off)
+    - Skip Intro `Cosmetics.SkipIntro` — on/off (default off)
+    - Extra Save Pages `Menus.ExtraSavePages` — on/off (default off)
+    - Show Save Names `Menus.SaveFileManager` — on/off (default off)
+    - **Saves** `SCREEN_SAVES`
+      - Move Save from Slot `Menus.MoveFrom` — slider 1–99 (default 1)
+      - Move Save to Slot `Menus.MoveTo` — slider 1–99 (default 5)
+      - Move Save `SAVES_MOVE` — button
+      - Name of Slot N `SAVES_SLOT` — text field, one per slot that has a save
+  - **Visual Effects** `SCREEN_EFFECTS`
+    - Background Blur `Cosmetics.BackgroundBlur` — choice: Vanilla / Off / Medium / High / Very High (default Vanilla)
+    - No Vignette `Cosmetics.NoVignette` — on/off (default off)
+    - No Flashes `Cosmetics.NoFlashes` — on/off (default off)
+    - No World Rumbles `Cosmetics.NoWorldRumble` — on/off (default off)
