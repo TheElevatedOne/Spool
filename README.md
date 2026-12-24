@@ -61,3 +61,7 @@ version matches `PluginVersion` in `src/SpoolPlugin.cs` and that the icon is a 2
 | `languages/en.json` | Menu texts (I18N) |
 | `icon.png` | A spool of silk: the game's HUD spool with its core relit as wound silk, in the game's achievement frame. Made by `tools/make_icon.py` from the extracted sprites |
 | `tests/PatchCheck`, `tests/NameCheck` | `make check`: every Harmony target and every PlayMaker, object, tool and sprite name against the installed game |
+
+## License
+
+MIT, see [LICENSE](LICENSE).
