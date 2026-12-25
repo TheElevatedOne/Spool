@@ -2,58 +2,74 @@
 
 ![Static Badge](https://img.shields.io/badge/CLAUDE-VIBECODED?style=for-the-badge&logo=claude&label=VIBECODED&labelColor=%23333333&color=%23de7356)
 
+![Icon](https://raw.githubusercontent.com/TheElevatedOne/Spool/refs/heads/main/icon.png)
+
 Many small quality-of-life mods for Hollow Knight: Silksong in one package, so you install one mod instead of fifty.
 Every feature can be turned on or off in-game under **Options → Mods → Spool**, and **every setting starts off**,
 so the game plays vanilla until you turn something on.
-**Active features** at the top of the menu lists everything you have changed from its default, with its value.
+**Active Features** at the top of the menu lists everything you have changed from its default, with its value.
 
 ## Features
 
+The sections below follow the in-game menu, and the **bold** names are the option names you see there.
+
 ### Tools
 
-| Tool | What changes |
-| --- | --- |
-| **Compass** | Free to buy. Once owned, it works **without a crest slot**. |
-| **Magnetite Brooch** | Free to buy. Works **without a crest slot**. Also pulls **shell shards**, not only rosaries. Can **pick loot up instantly** instead of pulling it. |
-| **Longclaw** | Works **without a crest slot**. Range is adjustable from **x1.00 to x2.50** (the game uses x1.25). |
-| **Silkspeed Anklets** | Work **without a crest slot**. Sprinting **no longer drains silk**. |
-| **Scuttlebrace** | Free to buy. Works **without a crest slot**. |
-| **Injector Band** | Works **without a crest slot**. |
-| **Wreath of Purity** | Works **without a crest slot**. **No longer wears out over time**. Maggot hits still break it. |
-| **Flea Brew** | Lasts **60 s** (5–300 s; the game uses 10 s). Hornet no longer flashes while it is active. |
-| **Flintslate** | Needle coatings (also Pollip Pouch) last **60 s** (5–300 s), without flashing. |
-| **Any tool** | Can be **thrown while sprinting**. |
+**Compass**, **Magnetite Brooch**, **Longclaw**, **Silkspeed Anklets**, **Scuttlebrace**, **Injector Band** and
+**Wreath of Purity** each have their own screen with:
+
+- **Auto Equip**: the tool works without a crest slot once you own it. You can still put it in a slot; it just
+  doesn't need one.
+- **Equip Without Owning**: the same, even before you have found or bought it.
+- **Free to Buy** (Compass, Magnetite Brooch and Scuttlebrace): it costs nothing in the shop.
+
+Some screens have more:
+
+| Screen | Option | What it does |
+| --- | --- | --- |
+| Magnetite Brooch | **Shell Shard Magnet** | Also pulls shell shards, not only rosaries. |
+| Magnetite Brooch | **Auto Pickup** | Picks loot up instantly instead of pulling it. |
+| Longclaw | **Longclaw Range** | x1.00 to x2.50 (the game uses x1.25). |
+| Silkspeed Anklets | **No Silk Cost** | Sprinting no longer drains silk. |
+| Wreath of Purity | **No Decay** | It no longer wears out over time. Maggot hits still break it. |
+| Flea Brew | **Longer Flea Brew** | Flea Brew lasts **Flea Brew Duration**: 60 s by default, 5–300 s (the game uses 10 s). |
+| Flea Brew | **No Flea Brew Flashing** | Hornet no longer flashes while Flea Brew is active. |
+| Flintslate | **Longer Needle Coating** | Fire and poison coatings (also the Pollip Pouch's) last **Coating Duration**: 60 s by default, 5–300 s. |
+| Flintslate | **No Coating Flashing** | Hornet no longer flashes while her needle is on fire or poisoned. |
+
+**Throw Tools While Sprinting**: any tool can be thrown while sprinting.
 
 **Tool Refund & Replenish**
 
-- **Refund on death**: tools you used since your last bench rest come back for free when you die.
-- **Replenish when not using tools**: once you haven't used any tool for 5–120 s (default 30 s), equipped tools
-  refill. Moving and needle attacks don't matter; using any tool restarts the wait.
-    - **Cost**: free, or the shell shards a bench would charge for it.
-    - **Amount**: a percentage (5–100 %, default 25 %) every interval (1–30 s, default 5 s), or everything at once.
+- **Refund on Death**: tools you used since your last bench rest come back for free when you die.
+- **Refill When Not Using Tools**: equipped tools refill once you haven't used any tool for a while. Moving and
+  needle attacks don't matter; using any tool restarts the wait.
+    - **Refill After Idle**: how long to wait, 5–120 s (default 30 s).
+    - **Replenish Cost**: `Free`, or `Shell Shards` (what a bench would charge).
+    - **Replenish Amount**: `Percentage` refills **Percent per Refill** (5–100 %, default 25 %) every
+      **Refill Interval** (1–30 s, default 5 s); `All at Once` refills everything.
 
-**All Tools Unlockable** (each one separately)
+**All Tools Unlockable** (each option separately)
 
-- Owning one **Silkshot** unlocks the other two.
-- Owning **Dead Bug's Purse** or the **Shell Satchel** unlocks the other.
-- Upgrading still leaves you the **Curveclaw**, **Druid's Eye** and **Claw Mirror**.
-- The **Snare Setter** comes back in Act 3, the **Needle Phial** once you have the Plasmium Gland.
-
-"Without a crest slot" means the tool works as long as you own it. You can still put it in a slot; it just
-doesn't need one. Each of these tools also has an **Equip Without Owning** option that makes it
-work before you have found or bought it.
+- **Silkshots**: owning one Silkshot unlocks the other two.
+- **Purse or Satchel**: owning Dead Bug's Purse or the Shell Satchel unlocks the other.
+- **Curveclaw**, **Druid's Eye** and **Claw Mirror**: you keep the tool after upgrading it.
+- **Snare Setter**: comes back in Act 3.
+- **Needle Phial**: comes back once you have the Plasmium Gland.
 
 ### Crests
 
-- **Witch Crest bind size**: the bind tendrils grow up to x3.00, separately with and without the Longclaw.
-- **Any-colour slots**: when all slots of a blue or yellow tool's colour are full, it goes into an empty slot of the
+- **Witch Bind Size** and **Longclaw Bind Size**: the Witch Crest's bind tendrils grow up to x3.00, without and
+  with the Longclaw.
+- **Any-Colour Slots**: when all slots of a blue or yellow tool's colour are full, it goes into an empty slot of the
   other colour.
-- **Critical hits with every crest**: the Wanderer Crest's critical hits work with any crest while you have 9 or more
-  silk, with +25 % crit chance (0–100 %).
-- **Pogo angle**: how far to the side of straight down the stick can point and still pogo in the air. 33 % (60°) is
+- **Critical Hits with Every Crest**: the Wanderer Crest's critical hits work with any crest while you have 9 or more
+  silk.
+    - **Crit Chance Bonus**: 0–100 % (default +25 %).
+- **Pogo Angle**: how far to the side of straight down the stick can point and still pogo in the air. 33 % (60°) is
   vanilla and the default. Lower narrows it down to 45° (0 %); higher widens it, so you can keep moving while you pogo:
-  50 % is 67.5° and 100 % is anywhere below horizontal.
-- **Shaman Crest dive bind**: the falling bind has no height limit, falls twice as fast with the Injector Band, and
+  50 % is 67.5° and 100 % is anywhere below horizontal. A picture of the stick zone shows next to the slider.
+- **Shaman Crest Dive Bind**: the falling bind has no height limit, falls twice as fast with the Injector Band, and
   hits enemies on the way down and with a shockwave on landing.
 
 ### Healing
@@ -62,88 +78,113 @@ Bind, silk and masks are on one screen.
 
 #### Bind
 
-- **Bind heals to full**: every bind heals to full, or a set 1–10 extra masks. The Beast Crest's rage and the Witch
-  Crest's tendrils heal without their usual cap.
-- **Bind silk cost**: binding needs 1–9 silk (the game uses 9). Silk above the cost is kept.
+- **Bind Heals to Full**: binding heals all your masks instead of 3. The Beast Crest's rage and the Witch Crest's
+  tendrils heal without their usual cap.
+    - **Extra Masks per Bind**: 0 heals to full; any other number (1–10) heals that many masks on top of a normal
+      bind.
+- **Bind Silk Cost**: binding needs 1–9 silk (the game uses 9). Silk above the cost is kept.
 - **Silk Suture**: a healing bind gives 1 mask the moment it starts and the rest when it completes, so an interrupted
-  bind still heals 1. Total healing stays the same. Separate toggles for Witch, Beast and Shaman Crests, maggoted and
-  lifeblood binds, and the Multibinder split (1 + 1 + 2 or 1 + 2 + 1).
+  bind still heals 1. Total healing stays the same.
+    - **Multibinder Split**: how the Multibinder's 4 masks are split after the first: `1 + 1 + 2` or `1 + 2 + 1`.
+    - **Witch Crest Suture**, **Beast Crest Suture**, **Shaman Crest Suture**, **Suture While Maggoted** and
+      **Suture with Lifeblood**: the same for those binds.
 
 #### Silk
 
-- **Silk per hit**: 1–5 silk for each needle hit (default 1, the game's value).
+- **Silk per Hit**: 1–5 silk for each needle hit (default 1, the game's value).
 - **Extra Silk Hearts**: 0–10 more Silk Hearts on top of yours, each regenerating one more silk (default 0).
-- **Silk on needle parry**: 0–9 silk when your needle clashes with an attack (default 0).
-- **Cross Stitch refund**: 1–9 silk (default 4) back after a **successful parry** with Cross Stitch, or
-  after a **missed parry**.
+- **Silk on Needle Parry**: 0–9 silk when your needle clashes with an attack (default 0).
+- **Cross Stitch Refund**: silk back after a `Successful Parry` or after a `Missed Parry` with Cross Stitch.
+    - **Cross Stitch Silk**: 1–9 silk (default 4).
 - **Free Clawline**: the Clawline costs no silk.
 
 #### Masks
 
-- **Mask regen**: after 20 s (5–120 s) without being hit, one mask comes back every 15 s (1–60 s).
-- **No double damage**: every enemy hit takes one mask at most.
+- **Mask Regen**: masks come back while you aren't hit.
+    - **Mask Regen Delay**: time without being hit before the first mask, 5–120 s (default 20 s).
+    - **Mask Regen Interval**: then one mask every 1–60 s (default 15 s).
+- **No Double Damage**: every enemy hit takes one mask at most.
 
 ### Collectibles
 
-- **Rosary multiplier**: x1.0 to x10.0 in steps of 0.1. Fractions round up or down at random, so x1.5 gives 1.5 times
+#### Rosaries
+
+- **Rosary Multiplier**: x1.0 to x10.0 in steps of 0.1. Fractions round up or down at random, so x1.5 gives 1.5 times
   as many on average. Rosary strings in shops cost the same multiple, so buying and breaking them gains nothing.
-- **Rosaries never permanently lost**: if you die again before reaching your cocoon, it keeps 1–100 % (default
-  100 %) of its rosaries. The cocoon can stay at the **previous death**, move to the **last death**, or appear **near
-  the bench you respawn at**.
-- **Shard multiplier**: x1.0 to x10.0, like the rosary multiplier.
-- **Uncapped shell shards**: no limit on how many you can carry.
-- **All enemies drop rosaries and shards**: an enemy without its own rosary or shard drop drops one per 5 points of
-  its health (1–50, separately for each).
+- **Rosaries Never Lost**: if you die again before reaching your cocoon, the rosaries aren't lost.
+    - **Rosaries Kept**: the cocoon keeps 1–100 % of them (default 100 %).
+    - **Cocoon Location**: the cocoon stays at the `Previous Death`, moves to the `Last Death`, or appears
+      `Near Respawn` at the bench.
+- **All Enemies Drop Rosaries**: enemies without their own rosary drop drop some.
+    - **Enemy HP per Rosary**: one rosary per 1–50 points of the enemy's health (default 5).
+
+#### Shell Shards
+
+- **Shard Multiplier**: x1.0 to x10.0, like the rosary multiplier.
+- **Uncapped Shards**: no limit on how many shell shards you can carry.
+- **All Enemies Drop Shards** and **Enemy HP per Shard**: like the rosary options above.
 
 ### Wishes
 
-- **Unbreakable deliveries**: delivery packages no longer break from hits, walls, death or fast travel.
-- **No delivery timer**: timed deliveries, like the Courier's Rasher, no longer run out.
-- **Easy gather and hunt wishes**: `AutoComplete` fills a wish's targets when you accept it,
-  `OnePickup` fills a target with one item or kill, `Multiplier` counts each item or kill 2–10 times.
+- **Unbreakable Deliveries**: delivery packages no longer break from hits, walls, death or fast travel.
+- **No Delivery Timer**: timed deliveries, like the Courier's Rasher, no longer run out.
+- **Gather and Hunt Wishes**: `Auto-Complete` fills a wish's targets when you accept it, `One Pickup` fills a target
+  with one item or kill, `Multiplier` counts each item or kill several times.
+    - **Wish Item Multiplier**: 2–10 (default 2).
 
 #### Journal
 
-- **One kill per journal entry**: one kill completes an enemy's Hunter's Journal entry.
-- **Always own the Farsight**: you have the completed Farsight, which shows completion in the
-  inventory. Turning it off takes it back on saves where Spool gave it.
+- **One Kill per Journal Entry**: one kill completes an enemy's Hunter's Journal entry.
+- **Always Own the Farsight**: you have the completed Farsight, which shows completion in the inventory. Turning it
+  off takes it back on saves where Spool gave it.
 
 #### Flea Festival
 
-- **Score multipliers**: x0.1 to x3.0 for the scores to beat in Juggling, Bouncing and Dodging (default x1.0).
-- **Speed multipliers**: x0.25 to x3.00 for the fleas' speed in each game; applies when you enter the festival.
+- **Juggling Scores**, **Bouncing Scores** and **Dodging Scores**: x0.1 to x3.0 for the scores to beat (default x1.0).
+- **Juggling Speed**, **Bouncing Speed** and **Dodging Speed**: x0.25 to x3.00 for the fleas' speed; applies when you
+  enter the festival.
 
 ### Map
 
-- **Auto map rooms**: the room you are in is mapped when you open the map, without resting at a bench.
-- **Without a quill** and **without the region map** let auto map work before you own a quill or buy the region's
-  map. Your save keeps its real quill and maps.
-- **Reveal region outline**: shows the rough map of the region you are in without buying it.
-- **Shakra stays onsite**: Shakra, the mapper, stays at every spot she visits instead of moving on.
+- **Auto Map Rooms**: rooms appear on your map as you enter them, no bench rest needed.
+    - **Map Without Region Map**: rooms are mapped even before you buy that area's map from Shakra.
+- **Reveal Region Outline**: shows the outline of the area you are in, even without its map.
+- **Map Without Quill**: both options above work even before you have a quill. Your save keeps its real quill and
+  maps.
+- **Shakra Stays Onsite**: Shakra, the mapper, stays at every spot she visits instead of moving on.
 
 ### HUD
 
-- **Auto-hide HUD**: the HUD fades out while you explore (to 0–100 % opacity) and comes back when an enemy is near and
-  on screen, in boss and arena fights, when you are hit, when health, silk, rosaries or shards change, and while health
-  or silk is below a set share.
-- **Recent items**: the last 5 (1–15) items you picked up are listed in the top right. The list is not saved.
+- **Auto-Hide HUD** (its own screen): the HUD fades out while you explore and comes back when an enemy is near and on
+  screen, in boss and arena fights, when you are hit, when health, silk, rosaries or shards change, and while health
+  or silk is low.
+    - **Hidden HUD Opacity**: 0–100 % (default 0 %).
+    - **Fade-Out Time**: 0.1–3 s (default 0.5 s).
+    - **Linger Time**: how long the HUD stays after a fight, hit or pickup, 0–30 s (default 5 s).
+    - **Enemy Show Distance**: 5–100 (default 25, about one screen).
+    - **Show at Low Health** and **Show at Low Silk**: below this share, 0–100 % (defaults 50 % and 0 %).
+- **Recent Items**: the last items you picked up are listed in the top right. The list is not saved.
+    - **Recent Items Shown**: 1–15 (default 5).
 
 ### Menus and Saves
 
-- **No right-stick slider snap**: the right stick no longer throws volume sliders to 0 or 10.
 - **Return to Bench**: a pause menu button that takes you to your bench like a death, without the rosary loss.
-- **Extra save pages**: 99 pages of 4 slots; <kbd>[</kbd> and <kbd>]</kbd> change the page on the save select screen.
-- **Save names and moving saves**: under **Menus and Saves → Saves** you can name each save and move a save to
-  another slot (1–40; a save already there swaps places). Names show on the save select screen. Slots above 4 need
-  extra save pages to be seen. Moving only works from the main menu.
-- **Skip intro**: the logo animation at game start plays instantly.
+- **No Right-Stick Slider Snap**: the right stick no longer throws volume and other sliders to 0 or 10.
+- **Skip Intro**: the logo animation at game start plays instantly.
+- **Extra Save Pages**: up to 99 pages of 4 save slots; <kbd>[</kbd> and <kbd>]</kbd> change the page on the save
+  select screen.
+- **Show Save Names**: shows your own names for saves on the save select screen.
+- **Saves** (its own screen): **Name of Slot 1**, **2**, … set those names. **Move Save from Slot**,
+  **Move Save to Slot** and **Move Save** move a save to another slot (1–40; a save already there swaps places).
+  Slots above 4 need **Extra Save Pages** to be seen. Moving only works from the main menu.
 
 ### Visual Effects
 
-- **Background blur**: `Vanilla`, `Off`, or a smoother, higher-resolution `Medium`, `High` or `Very high` (default `Vanilla`).
-- **No vignette**: removes the dark vignette around Hornet.
-- **No flashes**: removes white flashes (hits, bench rest, failed bind, skill prompt glow).
-- **No world rumbles**: stops the random world rumbles (screen shake and sound).
+- **Background Blur**: `Vanilla`, `Off`, or a smoother, higher-resolution `Medium`, `High` or `Very High`
+  (default `Vanilla`).
+- **No Vignette**: removes the dark vignette around Hornet.
+- **No Flashes**: removes the white flashes when you are hit, rest at a bench or fail a bind.
+- **No World Rumbles**: stops the random world rumbles (screen shake and sound).
 
 ## Installation
 
@@ -262,6 +303,8 @@ Change the settings in **Options → Mods → Spool**; they apply right away. Th
 
 ## Compatibility
 
+Made for Hollow Knight: Silksong 1.1 and tested on version 1.1.33502.
+
 Spool replaces these mods. Uninstall them, or turn off the matching Spool setting, so the feature isn't
 applied twice:
 FreeCompass, MagnetiteBroochPlus, AutoLoot, AlwaysLongClaw, ToolRefund, ReplenishTools, AllToolsUnlockable,
@@ -297,7 +340,8 @@ Return_to_Bench (DemoJameson), ExtraSaves (Voidlings), SaveFileManagerMod (mich1
 
 ## Bugs
 
-Report bugs with the steps to reproduce and your `BepInEx/LogOutput.log`.
+Report bugs on [GitHub issues](https://github.com/TheElevatedOne/Spool/issues) with the steps to reproduce and your
+`BepInEx/LogOutput.log`.
 
 [bepinex]: https://thunderstore.io/c/hollow-knight-silksong/p/silksong_modding/BepInExPack_Silksong/
 [i18n]: https://thunderstore.io/c/hollow-knight-silksong/p/silksong_modding/I18N/

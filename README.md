@@ -9,6 +9,13 @@ A BepInEx mod for Hollow Knight: Silksong that bundles many small quality-of-lif
 
 The full feature list and settings are on the mod page: [README_MOD.md](README_MOD.md).
 
+## Installation
+
+Install it from [Thunderstore](https://thunderstore.io/c/hollow-knight-silksong/p/ELEVATED/Spool/) with r2modman or
+the Thunderstore app; the dependencies come with it. To install by hand, download the zip from
+[Releases](https://github.com/TheElevatedOne/Spool/releases), and put the contents of its `plugins/` folder into
+`BepInEx/plugins/ELEVATED-Spool/`. It needs BepInExPack Silksong, I18N, ModMenu and Modlist.
+
 ## Building
 
 Requirements: .NET SDK 8+, Silksong installed through Steam, and an r2modman profile with
@@ -55,6 +62,10 @@ version matches `PluginVersion` in `src/SpoolPlugin.cs` and that the icon is a 2
 | `src/FleaFestival.cs` | Flea Festival multipliers |
 | `src/SaveMenus.cs` | Return to Bench, extra save pages |
 | `src/Fsm.cs` | PlayMaker helpers |
+| `src/MenuIcons.cs` | Tool and category icons in the menu, taken from the game's sprites |
+| `src/MenuDependents.cs` | Indented sub-options, locked while their main option is off |
+| `src/PogoPreview.cs` | The stick zone picture next to the Pogo Angle slider |
+| `src/SliderValueAlign.cs` | Keeps slider values on one line, right of the slider |
 | `src/Hud/AutoHideHud.cs` | Auto-hide HUD |
 | `src/Hud/RecentItems.cs` | Recent items list |
 | `src/SaveManager.cs` | Save names, moving saves |

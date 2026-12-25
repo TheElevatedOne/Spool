@@ -2,30 +2,26 @@
 
 ## 1.0.0
 
-- Initial release.
-- Tools: free and slotless Compass, Magnetite Brooch and Scuttlebrace; slotless Longclaw with adjustable range;
-  slotless Silkspeed Anklets without silk cost; Magnetite Brooch pulls shell shards and can pick loot up instantly.
-- Compass, Magnetite Brooch, Longclaw, Silkspeed Anklets and Scuttlebrace can optionally work before you own them.
-- Injector Band works without a crest slot; Wreath of Purity no longer wears out.
-- Crests: Witch Crest bind size, any-colour blue/yellow slots.
-- Silk: free Clawline, silk per hit, extra Silk Hearts, silk on needle and Cross Stitch parries.
-- Masks: mask regen, no double damage.
-- All enemies drop rosaries and shell shards.
-- Map: auto map rooms, optionally without quill or region map, and region outline reveal.
-- Wishes: unbreakable deliveries, no delivery timer.
-- Cosmetics: skip intro, background blur quality or off, no vignette, no flashes, no world rumbles.
-- Tools: longer Flea Brew and Flintslate without flashing, throw tools while sprinting.
-- Crests: critical hits with every crest, Shaman Crest dive bind.
-- Bind: heal to full or extra masks, cheaper bind, Silk Suture (1 mask at bind start).
-- Silk: Cross Stitch refunds silk on a catch or on a miss.
-- Journal: one kill per Hunter's Journal entry, optional always-owned Farsight.
-- Map: Shakra stays onsite. Wishes: easy gather and hunt wishes.
-- Flea Festival score and speed multipliers.
-- HUD: auto-hide HUD, recent items list.
-- Menus: Return to Bench, extra save pages, save names and moving saves.
-- Every setting is off by default.
-- Active features screen lists every setting you changed.
-- Tool refund on death and idle replenish (free or shell shards, percentage or all at once).
-- All Tools Unlockable, each tool group separately.
-- Rosary and shell shard multipliers, rosaries never permanently lost (keep 1–100 %, three cocoon locations),
-  uncapped shell shards.
+First release, for Hollow Knight: Silksong 1.1 (tested on 1.1.33502). Every setting starts off; turn features on in
+**Options → Mods → Spool**. **Active Features** lists everything you changed.
+
+- Tools: Auto Equip and Equip Without Owning for the Compass, Magnetite Brooch, Longclaw, Silkspeed Anklets,
+  Scuttlebrace, Injector Band and Wreath of Purity; Free to Buy for the Compass, Brooch and Scuttlebrace; Shell Shard
+  Magnet and Auto Pickup for the Brooch; Longclaw Range; Anklets without silk cost; Wreath of Purity without decay;
+  longer Flea Brew and needle coatings without flashing; Throw Tools While Sprinting.
+- Tool Refund & Replenish: refund on death, refill when not using tools (free or for shell shards, a percentage or
+  all at once). All Tools Unlockable, each tool separately.
+- Crests: Witch Crest bind size, Any-Colour Slots, critical hits with every crest, Pogo Angle with a picture of the
+  stick zone, Shaman Crest dive bind.
+- Healing: Bind Heals to Full or extra masks per bind, Bind Silk Cost, Silk Suture; Silk per Hit, Extra Silk Hearts,
+  silk on needle parry, Cross Stitch refund after a successful or missed parry, Free Clawline; Mask Regen, No Double
+  Damage.
+- Collectibles: rosary and shell shard multipliers, rosaries never lost (keep 1–100 %, three cocoon locations), all
+  enemies drop rosaries and shards, uncapped shards.
+- Wishes: unbreakable deliveries, no delivery timer, easier gather and hunt wishes, one kill per Hunter's Journal
+  entry, always own the Farsight, Flea Festival score and speed multipliers.
+- Map: auto map rooms (also without the region map or a quill), reveal region outline, Shakra stays onsite.
+- HUD: Auto-Hide HUD, Recent Items.
+- Menus and Saves: Return to Bench, No Right-Stick Slider Snap, Skip Intro, Extra Save Pages, save names and moving
+  saves between slots.
+- Visual Effects: background blur quality or off, no vignette, no flashes, no world rumbles.
